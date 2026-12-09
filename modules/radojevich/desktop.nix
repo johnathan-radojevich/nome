@@ -27,6 +27,10 @@
       homebrew = {
         enable = true;
 
+        taps = [
+          "rive-app/tap"
+        ];
+
         casks = [
           "actual"
           "backblaze"
@@ -42,6 +46,7 @@
           "notion"
           "orbstack"
           "parallels"
+          "rive-app/tap/rive-cli"
           "texifier"
           "yubico-authenticator"
         ];

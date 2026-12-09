@@ -32,8 +32,14 @@
   radojevich.ai.hm =
     { inputs', ... }:
     {
-      home.packages = [
-        inputs'.nix-claude-code.packages.default
-      ];
+      programs.claude-code = {
+        enable = true;
+        package = inputs'.nix-claude-code.packages.default;
+        mcpServers = {
+          "1password" = {
+            command = "1password-mcp";
+          };
+        };
+      };
     };
 }

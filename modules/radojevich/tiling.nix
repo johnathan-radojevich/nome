@@ -6,7 +6,7 @@
       { pkgs, ... }:
       {
         services.aerospace = {
-          enable = true;
+          enable = false;
 
           settings = builtins.fromTOML (builtins.readFile ./aerospace.toml);
         };

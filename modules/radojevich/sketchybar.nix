@@ -13,7 +13,7 @@
         ];
 
         services.sketchybar = {
-          enable = true;
+          enable = false;
           config = builtins.readFile ./sketchybarrc;
         };
       };
